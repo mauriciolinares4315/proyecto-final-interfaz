@@ -159,7 +159,7 @@ body {
     display: flex;
     justify-content: start;
     align-items: center;
-    gap: 10px;
+    gap: 20px;
 }
 
 .logo {
@@ -718,4 +718,252 @@ button::after {
     /* Sombra más intensa al elevar */
     box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
     cursor: pointer;
+}
+
+/* ================= RESPONSIVE ================= */
+
+/* TABLETS */
+@media screen and (max-width: 1024px) {
+
+    .menu {
+        flex-wrap: wrap;
+        gap: 40px;
+    }
+
+    .glass_card {
+        width: 80%;
+        height: auto;
+    }
+
+    .glass_card_projects {
+        width: 90%;
+    }
+
+    .hero_section {
+        flex-direction: column;
+        margin: 30px;
+        padding: 30px;
+        text-align: center;
+    }
+
+    .hero {
+        width: 100%;
+        align-items: center;
+    }
+
+    .hero_image {
+        width: 80%;
+        height: auto;
+    }
+
+    .titulo {
+        font-size: 40px;
+    }
+
+    .titulo_hero {
+        font-size: 40px;
+    }
+
+    .skills {
+        gap: 15px;
+    }
+
+    .card {
+        width: 220px;
+        height: 220px;
+    }
+
+    .imagen_projectos {
+        width: 100%;
+    }
+
+    .texto {
+        text-align: center;
+    }
+
+}
+
+/* MOBILE */
+@media screen and (max-width: 768px) {
+
+    body {
+        background-attachment: scroll;
+    }
+
+    .header {
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px;
+        text-align: center;
+    }
+
+    .logo {
+        width: 60px;
+    }
+
+    .texto_menu {
+        font-size: 18px;
+    }
+
+    .menu {
+        flex-direction: column;
+        gap: 30px;
+        padding: 20px;
+    }
+
+    .glass_card {
+        width: 85%;
+        height: auto;
+        padding: 20px;
+    }
+
+    .titulo {
+
+
+        font-size: 32px;
+        text-align: center;
+    }
+
+    .texto {
+        font-size: 16px;
+        text-align: center;
+    }
+
+    .imagen {
+        width: 80%;
+        height: auto;
+    }
+
+    .buttons {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .button {
+        font-size: 16px;
+        padding: 10px 20px;
+    }
+
+    .hero_section {
+        flex-direction: column;
+        margin: 15px;
+        padding: 20px;
+        gap: 20px;
+        border-radius: 30px;
+    }
+
+    .hero {
+        width: 100%;
+        align-items: center;
+        text-align: center;
+    }
+
+    .hero_image {
+        width: 100%;
+        height: auto;
+        margin-bottom: 0;
+    }
+
+    .titulo_hero {
+        font-size: 35px;
+    }
+
+    .sub_titulo_hero {
+        font-size: 20px;
+    }
+
+    .texto_hero {
+        font-size: 16px;
+    }
+
+    .titulo_skill {
+        font-size: 35px;
+        text-align: center;
+    }
+
+    .skills {
+        padding: 10px;
+        gap: 15px;
+    }
+
+    .card {
+        width: 100%;
+        max-width: 300px;
+        height: auto;
+        padding: 20px;
+    }
+
+    .card img {
+        width: 80px;
+        height: 80px;
+    }
+
+    .glass_card_projects {
+        width: 90%;
+        padding: 20px;
+    }
+
+    .imagen_projectos {
+        width: 100%;
+    }
+
+    .form-container {
+        margin: 15px;
+        padding: 20px;
+    }
+
+    .heading {
+        font-size: 35px;
+        text-align: center;
+    }
+
+    .form-container .form .button-container {
+        flex-direction: column;
+    }
+
+    .footer {
+        margin-top: 80px;
+        padding: 15px;
+        font-size: 14px;
+    }
+
+}
+
+/* SMALL MOBILE */
+@media screen and (max-width: 480px) {
+
+    .titulo {
+        font-size: 26px;
+    }
+
+    .titulo_hero {
+        font-size: 28px;
+    }
+
+    .sub_titulo_hero {
+        font-size: 18px;
+    }
+
+    .texto_hero,
+    .texto {
+        font-size: 14px;
+    }
+
+    .heading {
+        font-size: 28px;
+    }
+
+    .button {
+        width: 100%;
+        text-align: center;
+    }
+
+    .redes button {
+        width: 100%;
+    }
+
+    .redes button span {
+        width: 100%;
+    }
+
 }
